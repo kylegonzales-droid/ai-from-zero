@@ -18,11 +18,34 @@ body{background:#f8f9fc;color:#151828}.brand svg{color:#6552dd}.bar{gap:14px}nav
 @media(max-width:740px){.hero{background:linear-gradient(165deg,#eff7ff,#cce3ff);margin:18px 0 32px}.vista{top:auto;height:min(66vw,320px);background-position:79% center;mask-image:linear-gradient(transparent,#000 18%)}.hero .intro{padding:25px 6% calc(min(67vw,324px) + 16px);width:100%}.hero h1{font-size:clamp(39px,11vw,66px)}.intro p{max-width:410px}.progress,#sound{height:38px}.progress{padding:7px 11px}#sound{width:38px;margin-left:auto}.bar{gap:9px}.hero .btn{margin-top:16px}.lessonIntro{display:flex;flex-direction:column-reverse;align-items:stretch;gap:22px}.lessonIntro .art{aspect-ratio:2.21}.lessonIntro .picture{background-size:200.7% 302%;background-position:var(--x,0%) var(--y,0%)}.lessonIntro .p1,.lessonIntro .p3,.lessonIntro .p5{--x:100%}.lessonIntro h1{font-size:36px}.page{margin-top:22px}.step .icon{display:block;width:21px;height:21px;margin:0 0 4px}.art .badge{top:10px;left:10px}.page>*+*{margin-top:20px}}
 @media(max-width:370px){.bar{gap:6px}.progress{font-size:12px;padding:5px 7px;gap:5px}.brand{font-size:16px}.brand svg{width:24px}.ring{width:16px;height:16px}.ring:after{width:11px;height:11px}.hero .intro{padding-top:22px}}
 @media(prefers-reduced-motion:reduce){.card:hover .picture{transform:none}}
+
+.workJump{display:inline-block;padding:13px 10px;margin-left:5px;color:#173f72;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+#workshops{margin:46px 0 30px}#workshops>p{margin:10px 0 20px}
+.workGrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.workLink,.steps>div{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center}
+.workLink{background:white;border:1px solid #e0e6f0;padding:22px;border-radius:22px;transition:background .2s}
+.workLink:hover{background:#eef5ff}.workLink p,.steps p{margin-top:6px;font-size:15px}
+.stamp,.steps>div>b{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#e6f7ff,#c4dbff);color:#235598}
+.workLink:nth-child(even) .stamp{background:linear-gradient(135deg,#fbecff,#e2d7ff);color:#7141b5}
+.steps>div{grid-template-columns:auto minmax(0,1fr);align-items:start}.steps>div>b{width:30px;height:30px;border-radius:50%}.steps>div+div{border-top:1px solid #eee;padding-top:18px}
+.guide .panel .tag{margin-top:0}.guide a:not(.btn,.back){color:#224faa;text-decoration:underline;text-underline-offset:3px}
+.guide,#practiceBox>*{overflow-wrap:anywhere}.guide code{background:#edf4ff;color:#203e73;padding:1px 4px;border-radius:4px}
+#activity{scroll-margin:18px;background:linear-gradient(145deg,#eef6ff,#f6f2ff)}
+#practiceBox>*+*{margin-top:14px}#practiceBox label{display:block}#practiceBox .check{display:flex}
+#practiceBox textarea,#shell input,#practiceBox select{background:white;width:100%;min-width:0;font-size:16px}
+#practiceBox textarea{min-height:130px}#htmlTry,#screen{font:16px/1.5 monospace}
+#screen{white-space:pre-wrap;background:#19243a;color:#bcffda;padding:16px;border-radius:14px}
+#shell{display:grid;grid-template-columns:1fr auto;gap:8px}#shell label{grid-column:1/-1}
+#mini,#reply:not(:empty),.flowDemo,#rewrite:not(:empty){border-radius:16px;background:white;padding:18px}
+#mini strong{font-size:26px}#again>*,.flowDemo strong{display:block;margin-top:12px}#again .chips{display:flex}
+.guide [hidden]{display:none!important}.guide .chip{white-space:normal;background:white;max-width:100%}
+#practiceBox .btn:hover{transform:none}.flowDemo{min-height:210px}#step{min-width:min(100%,210px)}dialog{max-height:88dvh;overflow:auto}
+@media(max-width:760px){.workGrid{grid-template-columns:1fr}.workLink{padding:16px;gap:10px}.workLink h3{font-size:18px}.stamp{width:36px;height:36px;border-radius:12px}.workJump{font-size:14px;margin:4px 0 0;padding:10px 6px}.steps>div{gap:9px}.guide .steps{padding:16px}}
 </style></head><body>
 <header><div class="wrap bar"><a class="brand" href="#home"><svg viewBox="0 0 36 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.1" stroke-linecap="round"><path transform="rotate(0 18 18)" d="M18 3v8"/><path transform="rotate(30 18 18)" d="M18 3v8"/><path transform="rotate(60 18 18)" d="M18 3v8"/><path transform="rotate(90 18 18)" d="M18 3v8"/><path transform="rotate(120 18 18)" d="M18 3v8"/><path transform="rotate(150 18 18)" d="M18 3v8"/><path transform="rotate(180 18 18)" d="M18 3v8"/><path transform="rotate(210 18 18)" d="M18 3v8"/><path transform="rotate(240 18 18)" d="M18 3v8"/><path transform="rotate(270 18 18)" d="M18 3v8"/><path transform="rotate(300 18 18)" d="M18 3v8"/><path transform="rotate(330 18 18)" d="M18 3v8"/></g></svg>AI From Zero</a><nav aria-label="Main"><a href="#lessons">Lessons</a><a href="#lab">Prompt lab</a><a href="#resources">Resources</a></nav><button id="sound" aria-label="Sound effects" aria-pressed="false"></button><button class="progress" aria-label="View progress and saving preferences" id="progress"><span class="ring"></span><span id="percent">0% complete</span></button></div></header>
 <main class="wrap" tabindex="-1" id="app"></main>
 <footer><div class="wrap between"><span>AI From Zero</span><a href="#credits">Design &amp; credits</a></div></footer>
-<dialog id="prefs" aria-labelledby="prefTitle"><div class="between"><h3 id="prefTitle">Your progress</h3><button class="chip" onclick="prefs.close()">Close</button></div><p id="summary"></p><div id="doneList"></div><label class="check"><input id="remember" type="checkbox">Remember on this device</label><p id="storage" aria-live="polite"></p><label style="display:block" for="volume">Sound effects volume <output id="level"></output><input type="range" id="volume" min="0" max="100" step="5" value="45"></label><p class="small" id="soundNote"></p><button class="danger under" id="reset">Reset progress</button><div id="confirm" hidden>Clear all lesson marks? <button class="chip" id="yes">Clear</button> <button class="chip" id="no">Cancel</button></div></dialog>
+<dialog id="prefs" aria-labelledby="prefTitle"><div class="between"><h3 id="prefTitle">Your progress</h3><button class="chip" onclick="prefs.close()">Close</button></div><p id="summary"></p><div id="doneList"></div><label class="check"><input id="remember" type="checkbox">Remember on this device</label><p id="storage" aria-live="polite"></p><label style="display:block" for="volume">Sound effects volume <output id="level"></output><input type="range" id="volume" min="0" max="100" step="5" value="45"></label><p class="small" id="soundNote"></p><button class="danger under" id="reset">Reset progress</button><div id="confirm" hidden>Clear lesson and workshop marks? <button class="chip" id="yes">Clear</button> <button class="chip" id="no">Cancel</button></div></dialog>
 <script>
 const $=s=>document.querySelector(s),app=$('#app'),prefs=$('#prefs');
 const paths={arrow:'M4 12h16m-7-7 7 7-7 7',star:'M10 3Q10 12 2 13Q10 14 10 22Q11 14 19 13Q11 12 10 3ZM19 2v6m-3-3h6',chat:'M5 4h14q3 0 3 3v8q0 3-3 3H9l-6 4V7Q3 4 5 4Zm3 6h9M8 14h5',page:'M5 3h10l5 5v13H5zM14 3v6h6M9 13h7m-7 4h5',pen:'M3 21l2-6L17 3l4 4L9 19zM14 6l4 4',eye:'M1 12Q12-5 23 12Q12 29 1 12ZM16 12a4 4 0 1 0-8 0 4 4 0 1 0 8 0',ok:'M4 12l5 5L20 6'};
@@ -79,11 +102,11 @@ const lessons=[
 const key='ai-from-zero.v1';let done=[],remember=true,available=true;
 try{let data=JSON.parse(localStorage.getItem(key)||'null');if(data){remember=data.remember!==false;if(remember&&Array.isArray(data.done))done=[...new Set(data.done.filter(i=>Number.isInteger(i)&&i>=0&&i<6))]}}catch{available=false}
 function sync(){
-$('#percent').textContent=Math.round(done.length/6*100)+'% complete';$('.ring').style.setProperty('--done',done.length/6*100+'%');
-$('#summary').textContent=done.length+' of 6 lessons complete.';$('#doneList').innerHTML=lessons.map((l,i)=>'<div class="'+(done.includes(i)?'complete':'sub')+'">'+(done.includes(i)?'✓ ':'○ ')+l[0]+'</div>').join('');$('#remember').checked=remember;$('#remember').disabled=!available;$('#storage').textContent=!available?'Your browser blocked local saving. Progress lasts for this tab only.':remember?'This browser remembers completed lessons and sound preferences. Your prompts stay out of storage.':'Progress lasts for this tab. Saved lesson marks have been removed.'}
-function save(){try{localStorage.setItem(key,JSON.stringify(remember?{remember,done,soundOn,volume}:{remember}))}catch{available=false}sync()}
+$('#percent').textContent=Math.round(done.length/6*100)+'% lessons';$('.ring').style.setProperty('--done',done.length/6*100+'%');
+$('#summary').textContent=done.length+' of 6 lessons · '+badges.length+' of 5 workshops complete.';$('#doneList').innerHTML=lessons.map((l,i)=>'<div class="'+(done.includes(i)?'complete':'sub')+'">'+(done.includes(i)?'✓ ':'○ ')+l[0]+'</div>').join('');$('#remember').checked=remember;$('#remember').disabled=!available;$('#storage').textContent=!available?'Your browser blocked local saving. Progress lasts for this tab only.':remember?'This browser remembers completed lessons, workshops and sound preferences. Your prompts stay out of storage.':'Progress lasts for this tab. Saved lesson marks have been removed.'}
+function save(){try{if(remember)localStorage.setItem(workshopKey,JSON.stringify(badges));else localStorage.removeItem(workshopKey);localStorage.setItem(key,JSON.stringify(remember?{remember,done,soundOn,volume}:{remember}))}catch{available=false}sync()}
 $('#progress').onclick=()=>{$('#confirm').hidden=true;sync();prefs.showModal()};$('#remember').onchange=e=>{remember=e.target.checked;save()};
-$('#reset').onclick=()=>$('#confirm').hidden=false;$('#no').onclick=()=>$('#confirm').hidden=true;$('#yes').onclick=()=>{done=[];save();prefs.close();render()};
+$('#reset').onclick=()=>$('#confirm').hidden=false;$('#no').onclick=()=>$('#confirm').hidden=true;$('#yes').onclick=()=>{done=[];badges=[];save();prefs.close();render()};
 let ac,master,volume=45,soundOn=false,blocked=false;
 try{let data=JSON.parse(localStorage.getItem(key)||'{}');if(remember&&data){if(Number.isInteger(data.volume)&&data.volume>=0&&data.volume<=100)volume=data.volume;soundOn=data.soundOn===true&&volume>0}}catch{}
 function speaker(){
@@ -116,15 +139,119 @@ $('#sound').onclick=()=>{soundOn=!soundOn;if(soundOn){blocked=false;if(!volume)v
 $('#volume').oninput=e=>{volume=Number(e.target.value);soundOn=volume>0;blocked=false;if(!soundOn)silence();speaker();save()};
 $('#volume').onchange=()=>cue('page');
 document.addEventListener('click',e=>{
- const b=e.target.closest('button,a');if(!b||b.matches('#sound,[data-answer],#practice,#copy,.danger'))return;
+ const b=e.target.closest('button,a');if(!b||b.matches('#sound,[data-answer],[data-quiz],#practice,#copy,.danger'))return;
  cue(b.matches('a')?'page':'tap')
 },true);
 
 
 const go=(to,label,cl='')=>`<a class="btn ${cl}" href="#${to}">${label}${icon()}</a>`
-function home(){let next=lessons.findIndex((_,i)=>!done.includes(i));return `<section class="hero"><div class="vista" role="img" aria-label="A smiling robot with lilac headphones holding a golden star on a cloud"></div><div class="intro"><div class="tag">${icon('star')} Beginner’s guide</div><h1>AI From Zero</h1><p>Learn what AI is, how to talk to it, and how to use it in everyday life. No experience needed.</p>${go(next<0?'lab':'lesson-'+next,next<0?'Open prompt lab':done.length?'Continue learning':'Start learning')}</div></section>
+const guides=[
+['Your first ChatGPT chat','Send a request, check the answer and ask for a change.','chat','A chat works like a conversation with a helpful colleague. Give enough detail for a first draft, then ask for one change at a time.',[
+['Open a conversation','Visit <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> in your browser. Choose New chat for a fresh topic. If asked, sign in. With guest access, history can disappear when your session ends.'],
+['Type a specific request','Tap the message box. Try the practice prompt below, then tap the send arrow. The words you send are the prompt. The reply is a draft.'],
+['Continue in the same chat','Ask for a shorter version. Check dates, names and commitments against your notes. Copy the final text into your email app and review it yourself before sending.']],
+'What keeps the first draft in context?', ['Start a new conversation without the draft.','Ask for the change in the same conversation.'],1,'A follow-up in the same conversation can refer back to the earlier draft. In a new chat, include the relevant details again.',
+[['ChatGPT','https://chatgpt.com/'],['New chats and guest access','https://help.openai.com/en/articles/9125172-using-chatgpt-without-an-account']]],
+['Open a terminal','Explore folders with four harmless commands.','page','A terminal is a window for typing instructions. The shell, such as PowerShell or zsh, interprets them. Think of a folder as a room. You can ask where you are, look around or walk into another room.',[
+['Open the window','On Windows, open Start, search for Windows Terminal and choose PowerShell from the tab menu. You can also search for PowerShell directly. On a Mac, press Command + Space, type Terminal and press Return. In VS Code, choose Terminal → New Terminal. On a phone, use the simulator below.'],
+['Find your starting point','In PowerShell or macOS Terminal, type <code>pwd</code> and press Enter to show your current folder. Type <code>ls</code> to list what is inside. On Windows Command Prompt, use <code>cd</code> and <code>dir</code> instead.'],
+['Move between folders','Use <code>cd</code> followed by a folder name you actually see, like <code>cd Projects</code>. Use quotes around names with spaces. Type <code>cd ..</code> to go up one level. A missing folder error usually means you need to check your location or spelling.'],
+['Pause before pasting','A real terminal can delete files, install software or expose private information. Ask what each part of an unfamiliar command does. Never paste passwords or run unexplained commands as administrator.']],
+'How do you check what’s inside your current folder in PowerShell?', ['ls','cd ..'],0,'ls lists the contents. cd .. moves up to the parent folder.',
+[['Windows Terminal','https://learn.microsoft.com/en-us/windows/terminal/install'],['VS Code terminal','https://code.visualstudio.com/docs/terminal/basics']]],
+['Code a tiny webpage','Change a heading, preview it and fix a mistake.','pen','Code is a set of instructions. On a webpage, HTML describes the structure, CSS controls appearance and JavaScript adds behaviour. Start with one heading and one paragraph.',[
+['Ask for a small change','Try this in a chat assistant. “Write a tiny HTML page for a café. Use a heading and a paragraph. Explain each line. No scripts or external files.” Ask it to explain anything unfamiliar.'],
+['Read the pieces','The opening tag <code>&lt;h1&gt;</code> starts a heading. The closing tag <code>&lt;/h1&gt;</code> ends it. A pair of <code>&lt;p&gt;</code> tags wraps a paragraph. CSS can change the colour without changing the words.'],
+['Try the editor below','Change the text between the tags. Choose a colour and preview. Try removing the slash in the closing tag, read the feedback, then fix it. Real browsers sometimes repair broken HTML silently.'],
+['Try it on a computer','In a code editor such as VS Code, create a new empty practice folder and a file named <code>index.html</code>. Paste the example from the editor below, save, then double-click the file to open it in a browser. Edit, save and refresh. No terminal is needed for this page.'],
+['What about Codex?','A coding agent can work with project files and may run commands. If you already have Codex CLI installed, open a terminal in your practice folder, type <code>codex</code> and sign in if prompted. Ask “Explain index.html. Do not change files or run commands.” Review requested permissions. Later, request one change and inspect the differences before accepting.']],
+'Which change makes the heading say Hello?', ['Change its CSS colour.','Replace the words inside the h1 tags.'],1,'HTML holds the words. The colour is a style choice.',
+[['HTML basics','https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content'],['VS Code','https://code.visualstudio.com/'],['Codex CLI guide','https://learn.chatgpt.com/docs/codex/cli']]],
+['Plugins & connected apps','Decide what an assistant should be allowed to see or change.','star','A plugin adds a capability to an app, like attaching a whisk to a mixer. A connected app links a service you use. A tool is one specific operation, such as finding a file. Installing a plugin and granting account access can be separate steps.',[
+['Start with the smallest job','If you only need a paragraph rewritten, a made-up example in chat is enough. If you need to search an approved library, a connected app might help.'],
+['Find the connection','In ChatGPT, open Settings → Plugins. Some versions may show Apps. Select the service or its plugin and check the publisher. If offered, select Install plugin, then Connect. Options vary by account, region and workspace. If an option is missing, use the exercise below.'],
+['Check what you are granting','Sign in on the service’s own page. Check the account name and permission list. Reading, editing and sending are different powers. A service might bundle permissions. Cancel if the request is broader than you need. Never paste a password or secret key into the chat.'],
+['Test and disconnect','Try “Find my sample agenda and show the file name only. Do not edit or share it.” Confirm the result against the original. To remove access, return to the connected account in Settings, disconnect it and check the provider’s account permissions too.']],
+'You want to read one agenda. The plugin wants to send mail. What now?', ['Cancel and find a narrower option.','Approve it because the icon looks familiar.'],0,'Permission to send mail is unnecessary for this task. A familiar icon does not establish who published the plugin.',
+[['Connected apps in ChatGPT','https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt'],['VS Code extensions','https://code.visualstudio.com/docs/configure/extensions/extension-marketplace']]],
+['MCP servers, explained','Follow a real connection example and practise with a simulated server.','eye','MCP stands for Model Context Protocol. It gives AI apps a common way to ask other software what it can do and request a tool. Think of a restaurant menu. Reading the menu tells you what’s available. Placing an order is a separate step.',[
+['Follow the request','The host is the AI app you use. Its MCP client handles the conversation with a server. The server is a program that can offer tools, information called resources, or reusable prompts. A plugin may use MCP behind the scenes. Many plugins work other ways.'],
+['Choose local or remote','A local server can run as a process on your computer and exchange messages through standard input and output (stdio). A remote server can use a web address over HTTPS. A local program can still reach the internet. Only use a trusted publisher and check what data leaves your device.'],
+['Optional real example on a computer','In VS Code with Copilot selected, open the Command Palette with Ctrl + Shift + P on Windows or Command + Shift + P on Mac. Run <b>Chat: Open Customizations</b>, select <b>MCP Servers</b>, then <b>Add Server</b> in the User group. If unavailable, check the official guide below or use the simulator.'],
+['Check the address and scope','Choose HTTP. Microsoft’s documentation example uses <code>https://learn.microsoft.com/api/mcp</code>. Verify it in the linked VS Code guide first. Give it a name like <code>microsoftLearn</code>. Global → Copilot Global makes it available across compatible workspaces. Only choose that if you want that scope. Review trust prompts and cancel if unsure.'],
+['Verify the connection','In the chat tool picker, look for the documentation tools. Ask “Use Microsoft Learn to find documentation on Windows Terminal. Return the source link.” Check the tool request and open the returned source. If no tools appear, check the server status, sign-in and workspace rules. Stop or remove the server when finished.']],
+'What does discovering a tool tell you?', ['It ran successfully.','The server offers that operation.'],1,'Discovery lists available tools. A separate request invokes one, and you still need to verify its result.',
+[['MCP architecture','https://modelcontextprotocol.io/docs/learn/architecture'],['VS Code setup and trust','https://code.visualstudio.com/docs/agent-customization/mcp-servers']]]];
+const workshopKey=key+'.workshops';
+let badges=[];
+try{const saved=JSON.parse(localStorage.getItem(workshopKey)||'[]');if(remember&&Array.isArray(saved))badges=[...new Set(saved.filter(n=>Number.isInteger(n)&&n>=0&&n<guides.length))]}catch{}
+function shelf(){return `<section id="workshops"><div class="between"><h2>Hands-on workshops</h2><span class="small">${badges.length} of 5 complete</span></div><p>Choose a skill. All five activities work on your phone without installing anything.</p><div class="workGrid">${guides.map(([title,blurb,k],i)=>`<a class="workLink" href="#workshop-${i}"><span class="stamp">${icon(badges.includes(i)?'ok':k)}</span><div><h3>${title}</h3><p>${blurb}</p></div>${icon()}</a>`).join('')}</div></section>`}
+const buttons=(items,id)=>items.map((s,i)=>`<button class="chip" data-${id}="${i}">${s}</button>`).join('');
+function workshop(i){
+ const [title,desc,k,intro,steps,q,opts,correct,why,links]=guides[i];
+ app.innerHTML=`<article class="page guide"><a class="back" href="#workshops">${icon()} All workshops</a><div class="tag">Workshop 0${i+1} / 05</div><h1>${title}</h1><p>${intro}</p><a href="#activity" id="skip" class="btn pale">Jump to practice ↓</a>
+ <section class="panel steps">${steps.map(([h,p],n)=>`<div><b>${n+1}</b><div><h3>${h}</h3><p>${p}</p></div></div>`).join('')}</section>
+ <section class="panel" id="activity" tabindex="-1"><div class="tag">Offline practice</div><div id="practiceBox"></div></section>
+ <section class="panel"><div class="tag">Quick check</div><h3>${q}</h3>${opts.map((o,j)=>`<button class="opt" data-quiz="${j}" aria-pressed="false">${o}</button>`).join('')}<div id="verdict" class="feedback" role="status"></div><p id="earned">${badges.includes(i)?'✓ Workshop complete':''}</p></section>
+ <section class="panel"><h3>Official guides</h3><p>Optional online links. Some tools need an account, a compatible plan or permission from your organisation.</p><div class="chips">${links.map(([label,url])=>`<a class="chip" target="_blank" rel="noopener noreferrer" href="${url}">${label} ↗</a>`).join('')}</div></section>
+ <div class="between">${go('workshops','All workshops','pale')}${i<4?go('workshop-'+(i+1),'Next workshop'):go('lab','Try the prompt lab')}</div></article>`;
+ $('#skip').onclick=e=>{e.preventDefault();$('#activity').focus();$('#activity').scrollIntoView()};
+ app.querySelectorAll('[data-quiz]').forEach((b,j)=>b.onclick=()=>{let ok=j===correct;cue(ok?'yes':'retry');app.querySelectorAll('[data-quiz]').forEach(a=>a.setAttribute('aria-pressed',a===b));$('#verdict').className='feedback '+(ok?'good':'retry');$('#verdict').textContent=(ok?'Correct! ':'Try again. ')+why;if(ok){if(!badges.includes(i))badges.push(i);save();$('#earned').textContent='✓ Workshop complete · '+badges.length+' of 5'}});
+ [chatWalk,terminalWalk,codeWalk,permissionWalk,mcpWalk][i]($('#practiceBox'))
+}
+
+
+function chatWalk(box){
+ box.innerHTML='<h3>Remind the team</h3><p>Try this sample conversation. Nothing leaves this page.</p><label for="draft">Your prompt</label><textarea id="draft" readonly>Write a friendly two-sentence reminder for our team. The workshop is Friday at 4 pm in Room 2.</textarea><div class="chips"><button class="btn" id="simulate">Send example</button><button class="chip" id="take">Copy prompt</button></div><div id="reply" role="status"></div><div id="again"></div>';
+ $('#take').onclick=async e=>{const t=e.currentTarget,d=$('#draft');try{await navigator.clipboard.writeText(d.value);t.textContent='Copied'}catch{d.focus();d.select();t.textContent='Selected · use Copy'}};
+ $('#simulate').onclick=()=>{
+ $('#reply').innerHTML='<b>Example reply</b><p>Hi team, our workshop is this Friday at 4 pm in Room 2. See you there!</p>';
+ $('#again').innerHTML='<p>Ask for one change in the same chat.</p><div class="chips">'+buttons(['Make it shorter','Make it formal'],'follow')+'</div><p id="rewrite" role="status"></p>';
+ box.querySelectorAll('[data-follow]').forEach((b,j)=>b.onclick=()=>{$('#rewrite').textContent=(j?'Dear colleagues, the workshop will take place on Friday at 4 pm in Room 2. We look forward to seeing you.':'Team workshop this Friday at 4 pm in Room 2. See you there!')+' — Check that the day, time and room still match.'});
+ }
+}
+function terminalWalk(box){
+ box.innerHTML='<h3>Find the café project</h3><p>Tap a command or type it and press Enter. Try listing the folders, entering Projects and listing again. This is a pretend file system.</p><pre id="screen" role="log"></pre><form id="shell"><label for="command">Command</label><input id="command" maxlength="64" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="ls"><button class="btn">Run</button></form><div class="chips">'+buttons(['pwd','ls','cd Projects','cd ..'],'cmd')+'</div><p id="found" role="status"></p>';
+ let inside=false,lines=['Practice terminal · /Home'];
+ function run(str){
+ let cmd=str.trim().toLowerCase(),out='Try pwd, ls, cd Projects or cd ..';
+ if(cmd==='pwd')out=inside?'/Home/Projects':'/Home';
+ if(cmd==='ls'){out=inside?'cafe.html    notes.txt':'Projects';if(inside)$('#found').textContent='Found cafe.html! Try cd .. then pwd to check you’re back in /Home.'}
+ if(cmd==='cd projects'){out=inside?'Already in Projects.':'Entered Projects. Try ls.';inside=true}
+ else if(cmd==='cd ..'){inside=false;out='Back in /Home.'}
+ else if(cmd.startsWith('cd '))out='Folder missing. Try ls to see the names.';
+ lines=lines.concat('› '+str,out).slice(-7);$('#screen').textContent=lines.join('\n');$('#command').value=''
+ }
+ $('#screen').textContent=lines[0];$('#shell').onsubmit=e=>{e.preventDefault();run($('#command').value)};
+ box.querySelectorAll('[data-cmd]').forEach(b=>b.onclick=()=>run(b.textContent))
+}
+function codeWalk(box){
+ box.innerHTML='<h3>Make a café homepage</h3><label for="htmlTry">HTML · change the words between the tags</label><textarea id="htmlTry" maxlength="260" spellcheck="false"></textarea><label for="ink">Heading colour</label><select id="ink"><option value="#6041bb">Violet</option><option value="#006857">Forest</option><option value="#af354f">Berry</option></select><div class="chips"><button class="btn" id="showPage">Preview</button><button class="chip" id="restore">Reset code</button></div><p id="hint" role="status"></p><div id="mini"><strong></strong><p></p></div>';
+ function preview(){
+ const m=$('#htmlTry').value.match(/^\s*<h1>([^<>]+)<\/h1>\s*<p>([^<>]+)<\/p>\s*$/i);
+ $('#mini').hidden=!m;$('#hint').textContent=m?'Preview · h1 { color: '+$('#ink').value+'; }':'Use one <h1>Title</h1> and one <p>Sentence</p>. Check both closing slashes. This editor only understands these two tags.';
+ if(m){$('#mini strong').textContent=m[1];$('#mini strong').style.color=$('#ink').value;$('#mini p').textContent=m[2]}
+ }
+ $('#showPage').onclick=preview;$('#restore').onclick=()=>{$('#htmlTry').value='<h1>Sunrise Café</h1>\n<p>Fresh bread from 8 am.</p>';$('#ink').selectedIndex=0;preview()};$('#restore').onclick()
+}
+function permissionWalk(box){
+ box.innerHTML='<h3>Which permissions fit?</h3><p>Your team has approved a sample app to find one meeting agenda. Select only the permission it needs.</p>'+['Read the selected agenda','Edit all team files','Send email as you'].map(s=>'<label class="check"><input type="checkbox"> '+s+'</label>').join('')+'<button id="inspect" class="btn">Check my choices</button><p role="status" id="scope"></p>';
+ $('#inspect').onclick=()=>{const [r,w,s]=box.querySelectorAll('input');$('#scope').textContent=w.checked||s.checked?'Too much access. Remove editing and email. If bundled, cancel the connection.':r.checked?'Exactly enough. The app can read that agenda without editing files or sending email.':'No access granted. Reading just the selected agenda would allow the search.'}
+}
+function mcpWalk(box){
+ const steps=['Connect sample server','Discover tools','Review search','Allow once','Start again'];
+ box.innerHTML='<h3>Follow a tool request</h3><p>Simulation only. No server is contacted.</p><div class="flowDemo">AI app → MCP client → Microsoft Learn<br><strong id="stage"></strong><p id="trace" role="status"></p></div><div class="chips"><button class="btn" id="step"></button><button class="chip" id="deny" hidden>Decline</button></div>';
+ function show(n){
+ $('#stage').textContent=['Disconnected','Connected','Available tool','Review outgoing data','Example result','Declined'][n];
+ $('#trace').textContent=['Check the publisher and address first. This example uses Microsoft’s public documentation.','The client can now ask what the server offers. No search has run.','Search documentation. Prepare a search for Windows Terminal.','Send only “Windows Terminal” to Microsoft Learn? No files or chat history are included in this example.','Windows Terminal overview. In a real chat, open the source link and check the page before relying on it.','No search was sent. You can still read the official guides below.'][n];
+ $('#step').textContent=steps[n]||steps[4];$('#deny').hidden=n!==3;$('#step').onclick=()=>show(n>=4?0:n+1)
+ }
+ $('#deny').onclick=()=>show(5);show(0)
+}
+
+function home(){let next=lessons.findIndex((_,i)=>!done.includes(i));return `<section class="hero"><div class="vista" role="img" aria-label="A smiling robot with lilac headphones holding a golden star on a cloud"></div><div class="intro"><div class="tag">${icon('star')} Beginner’s guide</div><h1>AI From Zero</h1><p>Learn what AI is, how to talk to it, and how to use it in everyday life. No experience needed.</p>${go(next<0?'lab':'lesson-'+next,next<0?'Open prompt lab':done.length?'Continue learning':'Start learning')}<a class='workJump' href='#workshops'>Workshops ↓</a></div></section>
 <div class="between" id="lessons"><h2>Explore lessons</h2><span class="small">6 lessons · Go at your pace</span></div><div class="grid">${lessons.map(([title,desc],i)=>`<a class="card" href="#lesson-${i}">${art(i)}<div class="copy"><div class="row"><h3>${title}</h3>${icon()}</div><p>${desc}</p></div></a>`).join('')}</div>
-<section class="panel between soft"><div><h3>Have a task in mind?</h3><p>Build your own prompt, one detail at a time.</p></div>${go('lab','Try the prompt lab')}</section>`}
+${shelf()}<section class="panel between soft"><div><h3>Have a task in mind?</h3><p>Build your own prompt, one detail at a time.</p></div>${go('lab','Try the prompt lab')}</section>`}
 const back=`<a class="back" href="#lessons">${icon()} All lessons</a>`;
 function lesson(i){
 const [title,desc,intro,analogy,story,flow,tryIt,hint,demos,q,opts,correct,why]=lessons[i];
@@ -132,7 +259,7 @@ app.innerHTML=`<article class="page">${back}<div class="lessonIntro"><div><div c
 <section class="panel"><h3>${analogy}</h3><p>${story}</p><div class="flow">${[0,2,4].map((j,k)=>`<div class="step">${icon(['chat','star','page'][k])}<strong>${flow[j]}</strong><span>${flow[j+1]}</span></div>`).join(icon())}</div></section>
 <section class="panel"><h3>${tryIt}</h3><p>${hint}</p><div class="chips">${demos.map(([t],n)=>`<button class="chip" data-demo="${n}">${t}</button>`).join('')}</div><div id="sample" aria-live="polite"></div></section>
 <section class="panel"><span class="tag" style="margin:0">Quick check</span><h3>${q}</h3><div>${opts.map((o,n)=>`<button class="opt" data-answer="${n}" aria-pressed="false"><b>${'ABC'[n]}</b>${o}</button>`).join('')}</div><div id="feedback" class="feedback" aria-live="polite"></div><p id="status" class="small">${done.includes(i)?'✓ Completed':'Choose the correct answer to mark this lesson complete.'}</p></section>
-<div class="between">${go('lab','Build a prompt','pale')}${go(i<5?'lesson-'+(i+1):'resources',i<5?'Next lesson':'Explore resources')}</div></article>`;
+<div class="between">${go('lab','Build a prompt','pale')}${go(i<5?'lesson-'+(i+1):'workshops',i<5?'Next lesson':'Try workshops')}</div></article>`;
 function demo(n){app.querySelectorAll('[data-demo]').forEach((b,k)=>b.setAttribute('aria-pressed',n===k));$('#sample').innerHTML='<div class="example"><b>Prompt</b>'+demos[n][1]+'</div><div class="sample" style="margin-top:18px"><b class="label">Sample reply</b>'+demos[n][2]+'</div>'}
 demo(0);app.querySelectorAll('[data-demo]').forEach((b,n)=>b.onclick=()=>demo(n));
 app.querySelectorAll('[data-answer]').forEach((b,n)=>b.onclick=()=>{const ok=n===correct;cue(ok?(done.length===5&&!done.includes(i)?'finish':'yes'):'retry');app.querySelectorAll('[data-answer]').forEach((a,k)=>{a.setAttribute('aria-pressed',k===n);a.classList.toggle('good',k===n&&ok)});let f=$('#feedback');f.className='feedback '+(ok?'good':'retry');f.textContent=(ok?'Correct! ':'Try again. ')+why;if(ok){if(!done.includes(i))done.push(i);save();$('#status').textContent=(done.length===6?'✓ All six lessons complete.':'✓ Lesson complete.')+(!available?' This tab only.':'')}})}
@@ -169,10 +296,10 @@ const resources=[['ChatGPT','https://chatgpt.com/','Try a prompt and ask a follo
 const credits=[['shadcn/ui','shadcn-ui/ui','Accessible controls · MIT'],['Magic UI','magicuidesign/magicui','Playful details · MIT'],['Motion','motiondivision/motion','Transitions · MIT'],['Lucide','lucide-icons/lucide','Line icon style · ISC and MIT for Feather-derived icons'],['Tailwind CSS','tailwindlabs/tailwindcss','Spacing and responsive layout · MIT']];
 function links(isCredits){app.innerHTML=`<article class="page">${back}<h1>${isCredits?'Design & credits':'Resources'}</h1><p>${isCredits?'The illustrations were generated for this guide with OpenAI image generation. The interface uses original SVG icons, CSS and JavaScript. Short sound effects are synthesised locally with Web Audio. These projects informed the design. No third-party code, fonts or images are bundled.':'Everything in this tutorial works without an account. These optional links open online in a new tab. Some services may ask you to sign in or offer paid features.'}</p>${(isCredits?[['Design references',credits]]:[['Try a tool',resources.slice(0,4)],['Keep learning',resources.slice(4)]]).map(([h,items])=>`<h3>${h}</h3><div class="links">${items.map(([title,url,desc])=>`<a class="link" target="_blank" rel="noopener noreferrer" href="${isCredits?'https://github.com/'+url:url}"><div><strong>${title}</strong><span>${desc}</span></div>${icon()}</a>`).join('')}</div>`).join('')}</article>`}
 function render(){
-let route=location.hash.slice(1);if(!/^(lesson-[0-5]|resources|lab|credits|lessons)$/.test(route))route='home';
+let route=location.hash.slice(1);if(!/^(lesson-[0-5]|workshops|workshop-[0-4]|resources|lab|credits|lessons)$/.test(route))route='home';
 document.querySelectorAll('nav a').forEach((a,i)=>{let on=a.hash==='#'+route||(i===0&&(route==='home'||route.startsWith('lesson-')));a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-if(route==='lab')lab();else if(route==='credits'||route==='resources')links(route==='credits');else if(route.startsWith('lesson-'))lesson(+route.slice(-1));else app.innerHTML=home();
-sync();document.title=route==='home'||route==='lessons'?'AI From Zero':app.querySelector('h1').textContent+' · AI From Zero';app.focus({preventScroll:true});window.scrollTo({top:route==='lessons'?$('#lessons').getBoundingClientRect().top+scrollY-22:0,behavior:'instant'})}
+if(route.startsWith('workshop-'))workshop(+route.slice(-1));else if(route==='lab')lab();else if(route==='credits'||route==='resources')links(route==='credits');else if(route.startsWith('lesson-'))lesson(+route.slice(-1));else app.innerHTML=home();
+sync();document.title=route==='home'||route==='lessons'?'AI From Zero':app.querySelector('h1').textContent+' · AI From Zero';app.focus({preventScroll:true});window.scrollTo({top:(route==='lessons'||route==='workshops')?$('#'+route).getBoundingClientRect().top+scrollY-22:0,behavior:'instant'})}
 window.addEventListener('hashchange',render);render()
 </script></body></html>
 
